@@ -1,16 +1,43 @@
-## Hi there 👋
 
-<!--
-**undeacc/undeacc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">undeacc</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  <samp>just another person on the internet.</samp>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://img.shields.io/badge/status-lowkey-111111?style=flat-square">
+  <img src="https://img.shields.io/badge/mode-creating-111111?style=flat-square">
+</p>
+
+---
+
+```bash
+$ whoami
+undeacc
+
+$ interests
+linux / virtualization / networking / coding
+
+$ currently
+exploring things and breaking stuff.
+```
+
+### `$ ls interests/`
+
+- linux
+- python
+- qemu / kvm
+- networking
+- random projects
+
+### `$ cat thoughts.txt`
+
+> not trying to be someone.
+> just doing my own thing.
+
+---
+
+<p align="center">
+  <samp>less talking, more tinkering.</samp>
+</p>
