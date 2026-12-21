@@ -2,7 +2,7 @@
 <h1 align="center">undeacc</h1>
 
 <p align="center">
-  <samp>just another person on the internet.</samp>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=hey%2C+i'm+undeacc;just+exploring+the+internet...;linux+enthusiast;breaking+things+%26+fixing+them" />
 </p>
 
 <p align="center">
@@ -12,29 +12,30 @@
 
 ---
 
-```bash
-$ whoami
-undeacc
+### `$ whoami`
 
-$ interests
+just another person on the internet.
+
+### `$ interests`
+
 linux / virtualization / networking / coding
 
-$ currently
-exploring things and breaking stuff.
-```
+### `$ currently`
 
-### `$ ls interests/`
+learning, experimenting & breaking things.
 
-- linux
-- python
-- qemu / kvm
-- networking
-- random projects
+---
 
-### `$ cat thoughts.txt`
+### github stats
 
-> not trying to be someone.
-> just doing my own thing.
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=undeacc&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=undeacc&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=undeacc&theme=github-dark-blue&hide_border=true&background=0D1117" />
+</p>
 
 ---
 
